@@ -1,0 +1,153 @@
+* {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: space-between;
+      align-items: top;
+      padding: 50px;
+      
+      
+      background: #f5f5f5;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    .parent{
+      display:flex;
+      gap:20px;
+      flex-wrap: wrap;
+    }
+
+    .job-card {
+      width: 340px;
+      background: #000;
+      color: #fff;
+      border-radius: 24px;
+      padding: 22px 22px 20px;
+      box-shadow: 0 18px 35px rgba(0, 0, 0, 0.25);
+      
+    }
+
+    .job-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+
+    .company-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #fff;
+
+
+      overflow: hidden;
+
+    }
+
+    .company-logo img{
+      width: 100%;
+      height: 100%;
+      object-fit:contain;
+      padding:5px;
+    }
+
+    .save-btn {
+      border: 1px solid #e5e5e5;
+      background: #fff;
+      color: #111;
+      font-size: 12px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+    }
+
+    .save-btn span {
+      font-size: 13px;
+    }
+
+    .save-btn i {
+      font-style: normal;
+      font-size: 14px;
+    }
+
+    .company-row {
+      display: flex;
+      gap: 8px;
+      align-items: baseline;
+      margin-bottom: 6px;
+    }
+
+    .company {
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .time {
+      font-size: 12px;
+      color: #a7a7a7;
+    }
+
+    .job-title {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 14px;
+      line-height: 1.2;
+    }
+
+    .tags {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .tag {
+      font-size: 11px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: #f1f1f1;
+      color: #111;
+      font-weight: 500;
+    }
+
+    .divider {
+      height: 1px;
+      background: #333;
+      margin: 18px 0 14px;
+    }
+
+    .job-card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .rate {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .location {
+      font-size: 12px;
+      color: #b3b3b3;
+    }
+
+    .apply-btn {
+      border: none;
+      background: #fff;
+      color: #000;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
